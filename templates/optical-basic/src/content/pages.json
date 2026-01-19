@@ -1,0 +1,122 @@
+[
+  {
+    "id": "636dc283-e634-4d5d-aada-e6743db46036",
+    "sort": 1,
+    "title": "Home",
+    "permalink": "/",
+    "status": "published",
+    "published_at": "2025-04-07T18:17:00.000Z",
+    "seo": {
+      "meta_description": "Directus is a great choice for your headless CMS. I'm also padding out the meta description here just to get a check on the SEO score.",
+      "title": "Build your next website faster with our CMS Template",
+      "no_index": false,
+      "no_follow": false,
+      "og_image": "ea743e20-e6e9-4be8-a949-3771cd182810.png"
+    },
+    "date_created": "2025-05-07T00:49:42.958Z",
+    "user_created": "34f8d368-e08c-453c-ba81-6447635b4c3f",
+    "date_updated": "2025-09-04T09:46:46.562Z",
+    "user_updated": "34f8d368-e08c-453c-ba81-6447635b4c3f",
+    "blocks": [
+      "da4fe9b8-a033-4d25-817c-a82c2292a9de",
+      "2d9abe8f-a7ad-480d-8fc7-603c712e2f40",
+      "d8800894-b709-4cb2-b1b1-15fe564facc7",
+      "48c23f40-0c0e-49cf-8590-57a3fe90d059",
+      "bee38470-8d22-4323-8927-52c0949c0c87",
+      "79748a05-2cc7-468b-a7e3-2e4a3d36bb93",
+      "8e8e7eee-6d7e-400e-854c-4f383759382b"
+    ]
+  },
+  {
+    "id": "2a62887e-2384-4bd2-a919-7665d85fed07",
+    "sort": 4,
+    "title": "About Us",
+    "permalink": "/about-us",
+    "status": "published",
+    "published_at": "2024-12-01T17:00:00.000Z",
+    "seo": {
+      "title": "About Us",
+      "no_index": true
+    },
+    "date_created": "2025-05-07T00:49:42.958Z",
+    "user_created": "34f8d368-e08c-453c-ba81-6447635b4c3f",
+    "date_updated": "2025-08-15T08:14:20.338Z",
+    "user_updated": "34f8d368-e08c-453c-ba81-6447635b4c3f",
+    "blocks": [
+      "0ff1d6c4-ff77-46c6-ad02-f9ae31484505"
+    ]
+  },
+  {
+    "id": "93023385-f574-4040-9ead-42b717db2015",
+    "sort": 5,
+    "title": "Privacy Policy",
+    "permalink": "/privacy-policy",
+    "status": "published",
+    "published_at": "2024-05-01T16:00:00.000Z",
+    "seo": {
+      "title": "Privacy Policy for Simple Website CMS template",
+      "meta_description": "Here's all the fine print for our website. You can read it all. There's nothing secret. It's just words to fill up the page. You'll want to change them later.",
+      "og_image": "fd6440c2-dd48-4792-9d08-3124cd99b40f.png"
+    },
+    "date_created": "2025-05-07T00:49:42.958Z",
+    "user_created": "34f8d368-e08c-453c-ba81-6447635b4c3f",
+    "date_updated": "2025-08-22T09:18:31.174Z",
+    "user_updated": "6cbd24e7-7753-4a8b-b940-5052116c786e",
+    "blocks": [
+      "bc826e30-4988-4035-98bd-5ffc4799e5fc"
+    ]
+  },
+  {
+    "id": "0332139f-c7ca-4735-bd14-e1041bbbf43a",
+    "sort": 6,
+    "title": "GovTech",
+    "permalink": "/govtech",
+    "status": "published",
+    "published_at": "2025-09-01T09:30:00.000Z",
+    "seo": null,
+    "date_created": "2025-09-01T09:31:48.620Z",
+    "user_created": "34f8d368-e08c-453c-ba81-6447635b4c3f",
+    "date_updated": "2025-09-04T04:44:57.014Z",
+    "user_updated": "a442234d-1ccf-4cbc-ac53-966433d0a3df",
+    "blocks": [
+      "47cdd74c-4dc5-4e94-ac0a-838e7dc3caef",
+      "2efa6864-1888-49f7-a88c-0766bab62d9c",
+      "9cb44cd1-a488-4aa2-8e26-11766cb2f2e1",
+      "9a9a0b9d-5f00-4e0e-9bc6-96591ebf75cd"
+    ]
+  },
+  {
+    "id": "005ce306-ed42-4e04-863c-2f920b55b4c6",
+    "sort": null,
+    "title": "Search",
+    "permalink": "/search",
+    "status": "published",
+    "published_at": "2025-09-04T09:40:00.000Z",
+    "seo": null,
+    "date_created": "2025-09-04T09:41:31.558Z",
+    "user_created": "34f8d368-e08c-453c-ba81-6447635b4c3f",
+    "date_updated": null,
+    "user_updated": null,
+    "blocks": [
+      "65407716-c2be-4e59-9e1a-daae42cd5597"
+    ]
+  },
+  {
+    "id": "5f28f3a0-7a8f-4ccf-a9ca-ead5639ad331",
+    "sort": null,
+    "title": "E Advisor",
+    "permalink": "/eadvisor",
+    "status": "published",
+    "published_at": "2025-09-04T04:00:00.000Z",
+    "seo": null,
+    "date_created": "2025-09-04T09:55:55.910Z",
+    "user_created": "6cbd24e7-7753-4a8b-b940-5052116c786e",
+    "date_updated": "2025-09-04T10:03:53.742Z",
+    "user_updated": "6cbd24e7-7753-4a8b-b940-5052116c786e",
+    "blocks": [
+      "42c3f403-c59a-4e45-898b-429f4f64b5c3",
+      "6f39a399-2912-4dda-be33-98d7f708676e",
+      "a8d7d344-42e0-4574-acba-4c81e69ae18e"
+    ]
+  }
+]

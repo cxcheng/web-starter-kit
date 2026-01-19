@@ -1,0 +1,901 @@
+[
+  {
+    "id": "1c20661e-80c3-42f1-8683-dba7c36496af",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "1c20661e-80c3-42f1-8683-dba7c36496af",
+      "folder": "22bb5dc8-7d2e-43bb-a167-9d13ae0ebdee",
+      "source": "registry",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/.registry/22bb5dc8-7d2e-43bb-a167-9d13ae0ebdee",
+      "name": "@directus-labs/super-header-interface",
+      "version": "1.2.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.0.0 || ^11.0.0",
+      "local": true
+    }
+  },
+  {
+    "id": "1e195ca0-90fc-4d94-bbe0-1f1e51715b7c",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "1e195ca0-90fc-4d94-bbe0-1f1e51715b7c",
+      "folder": "directus-labs-tour-group-interface",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-labs-tour-group-interface",
+      "name": "@directus-labs/tour-group-interface",
+      "version": "1.0.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.0.0 || ^11.0.0",
+      "local": true
+    }
+  },
+  {
+    "id": "1ffa054c-883d-4acf-a367-8a9a28475b4f",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "1ffa054c-883d-4acf-a367-8a9a28475b4f",
+      "folder": "optical-overrides",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/optical-overrides",
+      "name": "optical-overrides",
+      "version": "1.0.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "optical-branding-hooks",
+          "type": "hook"
+        },
+        {
+          "name": "optical-branding-endpoints",
+          "type": "endpoint"
+        }
+      ],
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "2142adc3-3f53-4f4a-ad73-d079439ac623",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "2142adc3-3f53-4f4a-ad73-d079439ac623",
+      "folder": "directus-labs-switch-interface",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-labs-switch-interface",
+      "name": "@directus-labs/switch-interface",
+      "version": "1.0.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "3a9104d6-2388-4390-a56c-05c7a73f9e76",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "3a9104d6-2388-4390-a56c-05c7a73f9e76",
+      "folder": "283a0a11-25e9-45ca-b569-b1e4beeb075a",
+      "source": "registry",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/.registry/283a0a11-25e9-45ca-b569-b1e4beeb075a",
+      "name": "@directus-labs/experimental-m2a-interface",
+      "version": "1.1.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "3d6b0262-f1cf-49df-b000-38390ca781c0",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "3d6b0262-f1cf-49df-b000-38390ca781c0",
+      "folder": "directus-extension-interface-m2o-inline-non-editable",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-interface-m2o-inline-non-editable",
+      "name": "directus-extension-interface-m2o-inline-non-editable",
+      "version": "1.0.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "3d945459-e08d-4533-9509-69def4e2a04b",
+    "bundle": null,
+    "meta": {
+      "enabled": false,
+      "id": "3d945459-e08d-4533-9509-69def4e2a04b",
+      "folder": "directus-extension-navigation-collection-hook",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-navigation-collection-hook",
+      "name": "directus-extension-navigation-collection-hook",
+      "version": "1.0.0",
+      "type": "hook",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "3db6088a-ea65-4346-a40c-d95873266608",
+    "bundle": null,
+    "meta": {
+      "enabled": false,
+      "id": "3db6088a-ea65-4346-a40c-d95873266608",
+      "folder": "optical-redirect-assets-endpoint",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/optical-redirect-assets-endpoint",
+      "name": "optical-redirect-assets-endpoint",
+      "version": "1.0.0",
+      "type": "hook",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "40228450-e444-4920-9efc-78ce12942b9a",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "40228450-e444-4920-9efc-78ce12942b9a",
+      "folder": "directus-extension-seed",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-seed",
+      "name": "directus-extension-seed",
+      "version": "2.0.4",
+      "type": "hook",
+      "entrypoint": "dist/index.js",
+      "host": "^9.22.4",
+      "local": true
+    }
+  },
+  {
+    "id": "50caff42-ff2d-45e6-af84-778f21a128f4",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "50caff42-ff2d-45e6-af84-778f21a128f4",
+      "folder": "optical-computed-input",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/optical-computed-input",
+      "name": "optical-computed-input",
+      "version": "1.0.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "computed-display",
+          "type": "interface"
+        },
+        {
+          "name": "optical-computed-field",
+          "type": "interface"
+        }
+      ],
+      "host": "^10.0.0 || ^11.0.0",
+      "local": true
+    }
+  },
+  {
+    "id": "7b02a55f-2607-4fc0-8c18-4eb519a46166",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "7b02a55f-2607-4fc0-8c18-4eb519a46166",
+      "folder": "optical-publishing",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/optical-publishing",
+      "name": "optical-publishing",
+      "version": "1.0.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "Optical Publish APIs",
+          "type": "endpoint"
+        },
+        {
+          "name": "Optical Publish Interface",
+          "type": "interface"
+        },
+        {
+          "name": "Optical Publish Search APIs",
+          "type": "endpoint"
+        }
+      ],
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "bundle": null,
+    "meta": {
+      "enabled": false,
+      "id": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+      "folder": "directus-extension-multitenancy-bundle",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-multitenancy-bundle",
+      "name": "directus-extension-multitenancy-bundle",
+      "version": "1.0.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "assign-cookie",
+          "type": "hook"
+        },
+        {
+          "name": "assign-site",
+          "type": "hook"
+        },
+        {
+          "name": "assign-team",
+          "type": "hook"
+        },
+        {
+          "name": "create-team-policy",
+          "type": "hook"
+        },
+        {
+          "name": "override-public-url",
+          "type": "hook"
+        },
+        {
+          "name": "verify-site-policy",
+          "type": "hook"
+        },
+        {
+          "name": "policy-propagation-interface",
+          "type": "interface"
+        }
+      ],
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "93d53618-088c-4fc8-bf9f-d74f49ffda8e",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "93d53618-088c-4fc8-bf9f-d74f49ffda8e",
+      "folder": "directus-extension-optical-subscriptions",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-optical-subscriptions",
+      "name": "directus-extension-optical-subscriptions",
+      "version": "1.0.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "optical",
+          "type": "endpoint"
+        },
+        {
+          "name": "session",
+          "type": "display"
+        }
+      ],
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "97b91b62-f56c-493e-a557-6b9f3aaf3a53",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "97b91b62-f56c-493e-a557-6b9f3aaf3a53",
+      "folder": "c6630104-8add-428e-ad01-da28076b94ce",
+      "source": "registry",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/.registry/c6630104-8add-428e-ad01-da28076b94ce",
+      "name": "directus-extension-group-tabs-interface",
+      "version": "2.1.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.1.0",
+      "local": true
+    }
+  },
+  {
+    "id": "a818c420-7e6b-4754-a72c-b0b20f7d3be1",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "a818c420-7e6b-4754-a72c-b0b20f7d3be1",
+      "folder": "directus-extension-color-display",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-color-display",
+      "name": "directus-extension-color-display",
+      "version": "1.0.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.3.3",
+      "local": true
+    }
+  },
+  {
+    "id": "ad95e14e-2d6f-4e88-b9a9-aa1cf8d8a2a3",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "ad95e14e-2d6f-4e88-b9a9-aa1cf8d8a2a3",
+      "folder": "directus-labs-inline-repeater-interface",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-labs-inline-repeater-interface",
+      "name": "@directus-labs/inline-repeater-interface",
+      "version": "1.0.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.0.0 || ^11.0.0",
+      "local": true
+    }
+  },
+  {
+    "id": "b62b1485-3b54-488e-9298-c9da4b4919b4",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "b62b1485-3b54-488e-9298-c9da4b4919b4",
+      "folder": "b97a80c1-6a95-42ef-ac4b-d4c229497ac6",
+      "source": "registry",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/.registry/b97a80c1-6a95-42ef-ac4b-d4c229497ac6",
+      "name": "@directus-labs/seo-plugin",
+      "version": "1.1.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "seo-interface",
+          "type": "interface"
+        },
+        {
+          "name": "seo-display",
+          "type": "display"
+        }
+      ],
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "c1e9af79-fcd2-4ed1-ab3e-718689bb1681",
+    "bundle": null,
+    "meta": {
+      "enabled": false,
+      "id": "c1e9af79-fcd2-4ed1-ab3e-718689bb1681",
+      "folder": "directus-extension-api-extensions-bundle",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-api-extensions-bundle",
+      "name": "directus-extension-api-extensions-bundle",
+      "version": "1.0.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "publish-to-prod",
+          "type": "endpoint"
+        },
+        {
+          "name": "get-preview-page-and-navigation",
+          "type": "endpoint"
+        }
+      ],
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "c94ceb4c-aebc-4923-b07f-1e1c3fd13287",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "c94ceb4c-aebc-4923-b07f-1e1c3fd13287",
+      "folder": "directus-labs-tree-view-table-layout",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-labs-tree-view-table-layout",
+      "name": "@directus-labs/tree-view-table-layout",
+      "version": "1.0.1",
+      "type": "layout",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0 || ^11.0.0",
+      "local": true
+    }
+  },
+  {
+    "id": "e027a89f-5208-4be4-91c6-8c9b94c4b6f3",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "e027a89f-5208-4be4-91c6-8c9b94c4b6f3",
+      "folder": "directus-extension-migration-endpoint",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-migration-endpoint",
+      "name": "directus-extension-migration-endpoint",
+      "version": "1.0.0",
+      "type": "endpoint",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "e5a73553-7a25-4031-a0ce-dd7b6433f588",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "e5a73553-7a25-4031-a0ce-dd7b6433f588",
+      "folder": "524d07a5-ee55-487e-9941-2053e45057d7",
+      "source": "registry",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/.registry/524d07a5-ee55-487e-9941-2053e45057d7",
+      "name": "optical-singpass-bundle",
+      "version": "0.0.0",
+      "type": "bundle",
+      "entrypoint": {
+        "app": "dist/app.js",
+        "api": "dist/api.js"
+      },
+      "entries": [
+        {
+          "name": "singpass-scopes-handler",
+          "type": "hook"
+        }
+      ],
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "f2808dc9-b1b6-4c63-a76b-e5deecdf453e",
+    "bundle": null,
+    "meta": {
+      "enabled": false,
+      "id": "f2808dc9-b1b6-4c63-a76b-e5deecdf453e",
+      "folder": "directus-extension-publish-to-prod",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-publish-to-prod",
+      "name": "directus-extension-publish-to-prod",
+      "version": "1.0.0",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.3.3",
+      "local": true
+    }
+  },
+  {
+    "id": "fdc58a70-43f1-4be1-8fd4-e41bdb1f68cd",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "fdc58a70-43f1-4be1-8fd4-e41bdb1f68cd",
+      "folder": "directus-extension-hsts",
+      "source": "local",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/directus-extension-hsts",
+      "name": "directus-extension-hsts",
+      "version": "1.0.0",
+      "type": "hook",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
+    "id": "1f85a494-4b13-4650-87bd-7ca94a5b375c",
+    "bundle": "1ffa054c-883d-4acf-a367-8a9a28475b4f",
+    "meta": {
+      "enabled": true,
+      "id": "1f85a494-4b13-4650-87bd-7ca94a5b375c",
+      "folder": "optical-branding-endpoints",
+      "source": "local",
+      "bundle": "1ffa054c-883d-4acf-a367-8a9a28475b4f"
+    },
+    "schema": {
+      "name": "optical-branding-endpoints",
+      "type": "endpoint"
+    }
+  },
+  {
+    "id": "202079a1-50ec-405d-a72f-4d6b220ff3f1",
+    "bundle": "7b02a55f-2607-4fc0-8c18-4eb519a46166",
+    "meta": {
+      "enabled": true,
+      "id": "202079a1-50ec-405d-a72f-4d6b220ff3f1",
+      "folder": "Optical Publish Search APIs",
+      "source": "local",
+      "bundle": "7b02a55f-2607-4fc0-8c18-4eb519a46166"
+    },
+    "schema": {
+      "name": "Optical Publish Search APIs",
+      "type": "endpoint"
+    }
+  },
+  {
+    "id": "20855672-b0e6-4a20-9947-04ed90a23cba",
+    "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "meta": {
+      "enabled": false,
+      "id": "20855672-b0e6-4a20-9947-04ed90a23cba",
+      "folder": "create-team-policy",
+      "source": "local",
+      "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb"
+    },
+    "schema": {
+      "name": "create-team-policy",
+      "type": "hook"
+    }
+  },
+  {
+    "id": "28f366cf-6905-4f5b-90b8-d506e864ac63",
+    "bundle": "7b02a55f-2607-4fc0-8c18-4eb519a46166",
+    "meta": {
+      "enabled": true,
+      "id": "28f366cf-6905-4f5b-90b8-d506e864ac63",
+      "folder": "Optical Publish APIs",
+      "source": "local",
+      "bundle": "7b02a55f-2607-4fc0-8c18-4eb519a46166"
+    },
+    "schema": {
+      "name": "Optical Publish APIs",
+      "type": "endpoint"
+    }
+  },
+  {
+    "id": "3906ccac-2eb6-4110-9ef7-f81f3089875d",
+    "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "meta": {
+      "enabled": false,
+      "id": "3906ccac-2eb6-4110-9ef7-f81f3089875d",
+      "folder": "assign-site",
+      "source": "local",
+      "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb"
+    },
+    "schema": {
+      "name": "assign-site",
+      "type": "hook"
+    }
+  },
+  {
+    "id": "3bc8352a-8d97-4526-af24-24b42aa276b1",
+    "bundle": "50caff42-ff2d-45e6-af84-778f21a128f4",
+    "meta": {
+      "enabled": true,
+      "id": "3bc8352a-8d97-4526-af24-24b42aa276b1",
+      "folder": "computed-display",
+      "source": "local",
+      "bundle": "50caff42-ff2d-45e6-af84-778f21a128f4"
+    },
+    "schema": {
+      "name": "computed-display",
+      "type": "interface"
+    }
+  },
+  {
+    "id": "3ed424a2-43b9-421c-bf95-9f0bbdc3bd63",
+    "bundle": "50caff42-ff2d-45e6-af84-778f21a128f4",
+    "meta": {
+      "enabled": true,
+      "id": "3ed424a2-43b9-421c-bf95-9f0bbdc3bd63",
+      "folder": "optical-computed-field",
+      "source": "local",
+      "bundle": "50caff42-ff2d-45e6-af84-778f21a128f4"
+    },
+    "schema": {
+      "name": "optical-computed-field",
+      "type": "interface"
+    }
+  },
+  {
+    "id": "40798716-6242-4274-a341-106065be04e2",
+    "bundle": "b62b1485-3b54-488e-9298-c9da4b4919b4",
+    "meta": {
+      "enabled": true,
+      "id": "40798716-6242-4274-a341-106065be04e2",
+      "folder": "seo-interface",
+      "source": "registry",
+      "bundle": "b62b1485-3b54-488e-9298-c9da4b4919b4"
+    },
+    "schema": {
+      "name": "seo-interface",
+      "type": "interface"
+    }
+  },
+  {
+    "id": "467df9ae-713e-473a-bd47-01e4383ff256",
+    "bundle": "7b02a55f-2607-4fc0-8c18-4eb519a46166",
+    "meta": {
+      "enabled": true,
+      "id": "467df9ae-713e-473a-bd47-01e4383ff256",
+      "folder": "Optical Publish Interface",
+      "source": "local",
+      "bundle": "7b02a55f-2607-4fc0-8c18-4eb519a46166"
+    },
+    "schema": {
+      "name": "Optical Publish Interface",
+      "type": "interface"
+    }
+  },
+  {
+    "id": "4c11b0ae-96b7-49c3-8a18-713820aefeb4",
+    "bundle": "1ffa054c-883d-4acf-a367-8a9a28475b4f",
+    "meta": {
+      "enabled": true,
+      "id": "4c11b0ae-96b7-49c3-8a18-713820aefeb4",
+      "folder": "optical-branding-hooks",
+      "source": "local",
+      "bundle": "1ffa054c-883d-4acf-a367-8a9a28475b4f"
+    },
+    "schema": {
+      "name": "optical-branding-hooks",
+      "type": "hook"
+    }
+  },
+  {
+    "id": "519fd5cd-739c-43d8-9d8a-a595c8819e6e",
+    "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "meta": {
+      "enabled": false,
+      "id": "519fd5cd-739c-43d8-9d8a-a595c8819e6e",
+      "folder": "override-public-url",
+      "source": "local",
+      "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb"
+    },
+    "schema": {
+      "name": "override-public-url",
+      "type": "hook"
+    }
+  },
+  {
+    "id": "609efff9-5c77-4188-87e3-6c6fed4ddd2a",
+    "bundle": "93d53618-088c-4fc8-bf9f-d74f49ffda8e",
+    "meta": {
+      "enabled": true,
+      "id": "609efff9-5c77-4188-87e3-6c6fed4ddd2a",
+      "folder": "optical",
+      "source": "local",
+      "bundle": "93d53618-088c-4fc8-bf9f-d74f49ffda8e"
+    },
+    "schema": {
+      "name": "optical",
+      "type": "endpoint"
+    }
+  },
+  {
+    "id": "635098c3-1854-4542-aeec-e02ef42b1c8f",
+    "bundle": "b62b1485-3b54-488e-9298-c9da4b4919b4",
+    "meta": {
+      "enabled": true,
+      "id": "635098c3-1854-4542-aeec-e02ef42b1c8f",
+      "folder": "seo-display",
+      "source": "registry",
+      "bundle": "b62b1485-3b54-488e-9298-c9da4b4919b4"
+    },
+    "schema": {
+      "name": "seo-display",
+      "type": "display"
+    }
+  },
+  {
+    "id": "656f2506-d89c-4bab-86ff-b0cdd601b516",
+    "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "meta": {
+      "enabled": false,
+      "id": "656f2506-d89c-4bab-86ff-b0cdd601b516",
+      "folder": "policy-propagation-interface",
+      "source": "local",
+      "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb"
+    },
+    "schema": {
+      "name": "policy-propagation-interface",
+      "type": "interface"
+    }
+  },
+  {
+    "id": "7868d879-394e-4ef6-94f8-34c25c0e1444",
+    "bundle": "c1e9af79-fcd2-4ed1-ab3e-718689bb1681",
+    "meta": {
+      "enabled": false,
+      "id": "7868d879-394e-4ef6-94f8-34c25c0e1444",
+      "folder": "publish-to-prod",
+      "source": "local",
+      "bundle": "c1e9af79-fcd2-4ed1-ab3e-718689bb1681"
+    },
+    "schema": {
+      "name": "publish-to-prod",
+      "type": "endpoint"
+    }
+  },
+  {
+    "id": "813542a7-1300-46af-8824-a0227502ab8f",
+    "bundle": "c1e9af79-fcd2-4ed1-ab3e-718689bb1681",
+    "meta": {
+      "enabled": false,
+      "id": "813542a7-1300-46af-8824-a0227502ab8f",
+      "folder": "get-preview-page-and-navigation",
+      "source": "local",
+      "bundle": "c1e9af79-fcd2-4ed1-ab3e-718689bb1681"
+    },
+    "schema": {
+      "name": "get-preview-page-and-navigation",
+      "type": "endpoint"
+    }
+  },
+  {
+    "id": "b805e7d8-62e7-4689-bd79-8fe284417475",
+    "bundle": "93d53618-088c-4fc8-bf9f-d74f49ffda8e",
+    "meta": {
+      "enabled": false,
+      "id": "b805e7d8-62e7-4689-bd79-8fe284417475",
+      "folder": "session",
+      "source": "local",
+      "bundle": "93d53618-088c-4fc8-bf9f-d74f49ffda8e"
+    },
+    "schema": {
+      "name": "session",
+      "type": "display"
+    }
+  },
+  {
+    "id": "e1fd4a95-c66d-4aa0-ac03-f486f7cd4534",
+    "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "meta": {
+      "enabled": false,
+      "id": "e1fd4a95-c66d-4aa0-ac03-f486f7cd4534",
+      "folder": "verify-site-policy",
+      "source": "local",
+      "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb"
+    },
+    "schema": {
+      "name": "verify-site-policy",
+      "type": "hook"
+    }
+  },
+  {
+    "id": "ea6566fa-31ac-45eb-a8f6-2444ac74ff27",
+    "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "meta": {
+      "enabled": false,
+      "id": "ea6566fa-31ac-45eb-a8f6-2444ac74ff27",
+      "folder": "assign-team",
+      "source": "local",
+      "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb"
+    },
+    "schema": {
+      "name": "assign-team",
+      "type": "hook"
+    }
+  },
+  {
+    "id": "f657f87c-3a31-446c-85d5-590d66ee8398",
+    "bundle": "e5a73553-7a25-4031-a0ce-dd7b6433f588",
+    "meta": {
+      "enabled": true,
+      "id": "f657f87c-3a31-446c-85d5-590d66ee8398",
+      "folder": "singpass-scopes-handler",
+      "source": "registry",
+      "bundle": "e5a73553-7a25-4031-a0ce-dd7b6433f588"
+    },
+    "schema": {
+      "name": "singpass-scopes-handler",
+      "type": "hook"
+    }
+  },
+  {
+    "id": "fc3a63c8-f15f-4c81-841d-efceb58fa033",
+    "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb",
+    "meta": {
+      "enabled": false,
+      "id": "fc3a63c8-f15f-4c81-841d-efceb58fa033",
+      "folder": "assign-cookie",
+      "source": "local",
+      "bundle": "7b0fa9c1-db31-4ee3-ab87-157c4916dddb"
+    },
+    "schema": {
+      "name": "assign-cookie",
+      "type": "hook"
+    }
+  }
+]

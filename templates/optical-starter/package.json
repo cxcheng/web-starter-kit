@@ -1,0 +1,11 @@
+{
+  "author": "",
+  "description": "",
+  "directusTemplate": true,
+  "files": [
+    "src"
+  ],
+  "name": "directus-template-optical-starter",
+  "templateName": "optical-starter",
+  "version": "1.0.0"
+}

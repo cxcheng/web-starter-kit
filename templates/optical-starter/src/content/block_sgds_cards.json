@@ -1,0 +1,61 @@
+[
+  {
+    "id": "9970fd04-f3fa-41ba-a13c-86a739e74501",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_created": "2025-09-01T09:23:26.767Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:12.442Z",
+    "header": "Government Technology Agency (GovTech)",
+    "subheader": "GovTech builds tech for public good to improve the lives of Singaporeans and supports public agencies' efforts in driving digital transformation.",
+    "sgds_button": null,
+    "cards": [
+      1
+    ]
+  },
+  {
+    "id": "c3eb9138-9588-49c0-b72e-96b84e5bd68d",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_created": "2025-09-01T09:31:48.626Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:12.587Z",
+    "header": "Government Technology Agency (GovTech)",
+    "subheader": "GovTech builds tech for public good to improve the lives of Singaporeans and supports public agencies' efforts in driving digital transformation.",
+    "sgds_button": null,
+    "cards": [
+      2,
+      3,
+      34,
+      35
+    ]
+  },
+  {
+    "id": "ee5aa5c5-1858-4d0f-b32f-cf128f657665",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_created": "2025-09-02T07:20:51.817Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:12.855Z",
+    "header": "Connect with us",
+    "subheader": "GovTech communities and career opportunities",
+    "sgds_button": null,
+    "cards": [
+      70,
+      71,
+      72
+    ]
+  },
+  {
+    "id": "f41bdb61-83ec-4069-a95a-5fba62d980cf",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_created": "2025-09-02T07:16:28.583Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:13.175Z",
+    "header": "TechNews",
+    "subheader": "GovTech news and stories",
+    "sgds_button": "541f3041-eca2-4882-97f3-e7eb53171187",
+    "cards": [
+      67,
+      68,
+      69
+    ]
+  }
+]

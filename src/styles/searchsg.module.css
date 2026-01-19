@@ -1,0 +1,30 @@
+.searchsg-drawer {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 32px 0;
+	z-index: 1;
+}
+
+.searchsg-expansion {
+	display: block;
+}
+
+.searchsg-expansion[aria-hidden='true'] {
+	display: none;
+}
+
+.searchsg-searchbar {
+	box-sizing: border-box;
+	height: 50px;
+	margin: auto;
+	max-width: 1440px;
+	padding: 0 32px;
+	width: 100%;
+}
+
+@media (min-width: 1024px) {
+	.searchsg-searchbar {
+		height: 64px;
+	}
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "4516009c-8a04-49e4-b4ac-fd4883da6064",
+    "name": "Editor",
+    "icon": "nest_wake_on_approach",
+    "description": "Role that has the ability to edit and publish all content.",
+    "parent": null,
+    "children": null,
+    "policies": null,
+    "users": null
+  },
+  {
+    "id": "d70780bd-f3ed-418b-98c2-f5354fd3fa68",
+    "name": "Content Admin",
+    "icon": "admin_panel_settings",
+    "description": "Role with full rights to edit all content. Useful for simple sites or those without publishing approval workflows.",
+    "parent": null,
+    "children": null,
+    "policies": null,
+    "users": null
+  },
+  {
+    "id": "f76ec6c3-6987-49dc-af78-209cd6c7447b",
+    "name": "Administrator",
+    "icon": "verified",
+    "description": "$t:admin_description",
+    "parent": null,
+    "children": null,
+    "policies": null,
+    "users": null
+  },
+  {
+    "id": "f79a71f5-08a3-4d1c-a49c-cc9859579a6a",
+    "name": "Singpass User",
+    "icon": "supervised_user_circle",
+    "description": null,
+    "parent": null,
+    "children": null,
+    "policies": null,
+    "users": null
+  }
+]

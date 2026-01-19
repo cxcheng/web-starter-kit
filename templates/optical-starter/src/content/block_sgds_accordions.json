@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1d554c56-bf46-426f-9d4a-e899fa3a8fb4",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_created": "2025-09-03T03:48:51.051Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:12.265Z",
+    "header": "Event Information",
+    "allow_multiple": false,
+    "variant": "default",
+    "density": "default",
+    "sgds_accordion_items": [
+      "952ea744-d96e-42df-91a4-b90568a5ff7f",
+      "dba523fd-36b9-4e88-9b08-9bf94cdb6807",
+      "4e665142-d1cb-48fe-b142-5cfcaa3441be"
+    ]
+  },
+  {
+    "id": "a6dc0b53-1e2c-4812-b8cb-b91c2a963ed8",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_created": "2025-09-04T10:01:27.805Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:12.501Z",
+    "header": "Header",
+    "allow_multiple": false,
+    "variant": "border",
+    "density": "default",
+    "sgds_accordion_items": [
+      "f251426a-b95d-4a49-a554-048f044e9508",
+      "6682bd22-a39e-4894-a25d-00907ce7dbfd"
+    ]
+  },
+  {
+    "id": "d7f86047-835b-45bd-98ba-d2fe6ef4ac6b",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_created": "2025-09-03T08:46:15.167Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:12.634Z",
+    "header": "Registration & Ticketing",
+    "allow_multiple": false,
+    "variant": "default",
+    "density": "default",
+    "sgds_accordion_items": [
+      "e5969c38-96c8-4a34-ae0b-d7040ec0b2bb",
+      "aba3eb1f-73ee-48a1-a1b8-4db51a6cc2e1"
+    ]
+  }
+]

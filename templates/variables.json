@@ -1,0 +1,4 @@
+{
+    "https://starter.staging.optical.gov.sg": "http://localhost:3000",
+    "https://cms.starter.staging.optical.gov.sg": "http://localhost:8055"
+}

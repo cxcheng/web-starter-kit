@@ -1,0 +1,12 @@
+optical-footer a:focus,
+optical-footer a:focus-visible {
+  outline: 0;
+}
+
+optical-footer a:focus-visible {
+  box-shadow: 0 0 0 4px var(--sgds-blue-400);
+}
+
+body {
+  --sgds-font-family-brand: Lato, system-ui, sans-serif;
+}

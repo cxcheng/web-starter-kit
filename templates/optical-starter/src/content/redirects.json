@@ -1,0 +1,13 @@
+[
+  {
+    "id": "d221f606-0bd0-48cf-945d-8ae8865baebc",
+    "response_code": "301",
+    "url_from": "/old-about-us",
+    "url_to": "/about-us",
+    "note": null,
+    "date_created": "2025-05-07T01:16:13.531Z",
+    "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+    "date_updated": "2025-12-12T06:43:13.467Z",
+    "user_updated": "c1d7fe04-08c4-4143-a7bd-487463602d5b"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "description": "Optical is a secure, government-ready content management system (CMS) that separates content management from content delivery. This decoupled model provides the flexibility for agencies to design their own user experience while managing content centrally and publishing it anywhere — websites, apps, or digital services.",
+  "id": "ab89c489-faea-4310-8b59-7ddb3caf279a",
+  "social_links": [
+    {
+      "service": "github",
+      "url": "https://github.com/directus/directus"
+    },
+    {
+      "service": "linkedin",
+      "url": "https://www.linkedin.com/company/directus-io"
+    },
+    {
+      "service": "youtube",
+      "url": "https://www.youtube.com/c/DirectusVideos"
+    },
+    {
+      "url": "https://directus.chat/",
+      "service": "discord"
+    },
+    {
+      "url": "https://x.com/directus",
+      "service": "x"
+    }
+  ],
+  "tagline": "The best site ever",
+  "title": "Optical Starter Kit",
+  "url": "http://localhost:3000",
+  "favicon": null,
+  "logo": "644a0a12-6166-4c03-8d9c-d24b548a7eff",
+  "openai_api_key": null,
+  "directus_url": "http://localhost:8055",
+  "logo_dark_mode": "1293828b-93ac-4e23-86dd-5a5956dfa355",
+  "accent_color": "#07336A",
+  "date_created": "2025-12-12T06:43:14.893Z",
+  "user_created": "c1d7fe04-08c4-4143-a7bd-487463602d5b",
+  "date_updated": "2025-09-04T14:25:35.061Z",
+  "user_updated": null,
+  "optical_meta_robots": "User-Agent: *\nDisallow: /",
+  "optical_meta_csp": "default-src 'self' https://*.gov.sg/ https://*.dcube.cloud/;\nconnect-src 'self' wss: https://*.gov.sg/ https://*.dcube.cloud/ https://www.google-analytics.com/;\nimg-src 'self' blob: data: http://localhost:8055/ https://*.gov.sg/;\nfont-src 'self' data: https://*.gov.sg/ https://*.dcube.cloud/;\nframe-ancestors http://localhost:8055/;\nscript-src 'self' 'unsafe-eval' 'unsafe-inline' blob: https://*.gov.sg/ https://*.dcube.cloud/ https://cdn.jsdelivr.net/gh/lit/ https://cdn.jsdelivr.net/npm/@govtechsg/ https://cdn.jsdelivr.net/npm/@webcomponents/ https://unpkg.com/@aibots-public/ https://www.googletagmanager.com/;\nstyle-src 'self' 'unsafe-inline' https://*.gov.sg/ https://*.dcube.cloud/ https://cdn.jsdelivr.net/npm/@govtechsg/;",
+  "optical_meta_head": null,
+  "optical_meta_body": null,
+  "searchsg_client_id": "9227721d-68ed-4bec-bb39-5d6051dcdb75",
+  "logo_vertical_offset": 0
+}

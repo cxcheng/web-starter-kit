@@ -1,0 +1,27 @@
+.preview-indicator-container {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    z-index: 9999;
+}
+
+.preview-indicator {
+    background-color: #07336A;
+    color: #FFFFFF;
+    padding: 2px 16px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+
+    display: flex;
+    gap: 16px;
+    white-space: nowrap;
+}
+
+.preview-indicator-label {
+    margin-left: 4px;
+}
+
+.preview-indicator-action {
+    color: #FFFFFF;
+}

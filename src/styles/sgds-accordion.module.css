@@ -1,0 +1,22 @@
+.header-container {
+	padding-right: var(--sgds-padding-none);
+}
+
+.header-container[data-variant="default"] h2 {
+	margin-left: 1.1rem;
+}
+
+@media (min-width: 1024px) {
+	.header-container {
+		padding-right: var(--sgds-padding-xl);
+	}
+
+	.header-container h2 {
+		margin-left: 0;
+		margin-top: .65rem;
+	}
+
+	.header-container[data-variant="default"] h2 {
+		margin-left: 0;
+	}
+}

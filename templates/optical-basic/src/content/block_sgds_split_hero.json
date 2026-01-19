@@ -1,0 +1,54 @@
+[
+  {
+    "id": "a0029e35-582d-4fc3-9525-8553f7274f10",
+    "sort": null,
+    "user_created": "a442234d-1ccf-4cbc-ac53-966433d0a3df",
+    "date_created": "2025-09-03T03:55:52.556Z",
+    "user_updated": null,
+    "date_updated": null,
+    "header": "GovTech Decoded",
+    "image": "ca7d74d2-7d87-4d2a-9874-79461d52f41f",
+    "image_position": "left",
+    "sgds_button": "b36d940a-5f4c-470e-ad05-5ba44f938a24",
+    "text": "Dive into the world of tech with our latest video-podcast series. Hear from GovTech experts as they decode technical speak and discuss the latest tech trends."
+  },
+  {
+    "id": "3f1e6812-31ce-49bd-bad2-d6d6fcb6c9af",
+    "sort": null,
+    "user_created": "a442234d-1ccf-4cbc-ac53-966433d0a3df",
+    "date_created": "2025-09-03T03:55:52.641Z",
+    "user_updated": null,
+    "date_updated": null,
+    "header": "Engineering a Digital Government",
+    "image": "eaa54749-84ae-4c80-80a5-97f46dffe955",
+    "image_position": "right",
+    "sgds_button": "9ea3777b-e4bb-4cf4-b956-6d4bdbc6913b",
+    "text": "Explore the suite of tech stacks and shared platforms that empower agencies and vendors to build and implement digital solutions across Government."
+  },
+  {
+    "id": "6ed55c58-7c79-49c5-b79d-51f94e0d19ce",
+    "sort": null,
+    "user_created": "a442234d-1ccf-4cbc-ac53-966433d0a3df",
+    "date_created": "2025-09-03T03:55:52.696Z",
+    "user_updated": null,
+    "date_updated": null,
+    "header": "Why join GovTech",
+    "image": "1a54a418-2e35-49ee-b797-92748dd2c127",
+    "image_position": "left",
+    "sgds_button": "c8c87705-a7e5-464e-958e-f58eb38cbfef",
+    "text": "Join us in improving lives through technology and pursuing learning and leadership opportunities at the same time."
+  },
+  {
+    "id": "66981da6-e37d-49a0-bd55-4aff95cc4534",
+    "sort": null,
+    "user_created": "6cbd24e7-7753-4a8b-b940-5052116c786e",
+    "date_created": "2025-09-04T10:03:05.213Z",
+    "user_updated": "6cbd24e7-7753-4a8b-b940-5052116c786e",
+    "date_updated": "2025-09-04T10:03:53.754Z",
+    "header": "Hero",
+    "image": "02f8dab8-e313-4371-bbfe-51fc3e64b0a7",
+    "image_position": "left",
+    "sgds_button": "eccf5973-81b9-4e3a-bdad-485fe8c2babc",
+    "text": "some text"
+  }
+]
